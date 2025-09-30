@@ -1,0 +1,128 @@
+/* style.css - Modern, responsive college project portal styles */
+
+:root {
+    --primary: #2a5298;
+    --secondary: #1e3c72;
+    --accent: #f9d423;
+    --bg: #f4f7fa;
+    --text: #222;
+    --radius: 8px;
+    --shadow: 0 2px 8px rgba(44,62,80,0.08);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    color: #fff;
+    padding: 1.5rem 0 1rem 0;
+    box-shadow: var(--shadow);
+}
+
+header h1 {
+    text-align: center;
+    margin-bottom: 0.5rem;
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    background: #fff;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 2rem;
+}
+
+section {
+    margin-bottom: 2.5rem;
+}
+
+h2 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+button, input[type="submit"] {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: var(--radius);
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 1rem;
+}
+
+button:hover, input[type="submit"]:hover {
+    background: var(--accent);
+    color: var(--secondary);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-top: 1rem;
+}
+
+input, textarea {
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: var(--radius);
+    font-size: 1rem;
+    resize: vertical;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background: #e9ecef;
+    color: #555;
+    margin-top: 2rem;
+    font-size: 1rem;
+    border-top: 1px solid #d1d5db;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 1rem;
+    }
+    nav ul {
+        gap: 1rem;
+    }
+    h1 {
+        font-size: 1.3rem;
+    }
+}
